@@ -18,7 +18,17 @@
   // A phrase with listener forms ({>…|…}) says who it is said to, so the prompt matches the answer.
   for (const it of ALL) if (/\{>/.test(it.th)) {
     const base = it.en;
-    Object.defineProperty(it, 'en', { enumerable: true, get: () => `${base} (a ${S.partner === 'female' ? 'una mujer' : 'un hombre'})` });
+    Object.defineProperty(it, 'en', { enumerable: true, get: () => `${enFill(base)} (a ${S.partner === 'female' ? 'una mujer' : 'un hombre'})` });
+  }
+  // A meaning can have the marks too ("my name is {Kumar|Priya}", "soy {vegetariano|vegetariana}"): show and
+  // say one form, the learner's own unless a line has another speaker.
+  const enFill = (s, f = S.gender === 'female', lf = S.partner === 'female') => (s || '')
+    .replace(/\{>([^|{}]*)\|([^|{}]*)\}/g, (m, a, b) => (lf ? b : a))
+    .replace(/\{([^|{}>]*)\|([^|{}]*)\}/g, (m, a, b) => (f ? b : a));
+  const hasForms = s => /\{[^{}]*\|/.test(s || '');
+  for (const it of ALL) if (!/\{>/.test(it.th) && hasForms(it.en)) {
+    const raw = it.en;
+    Object.defineProperty(it, 'en', { enumerable: true, get: () => enFill(raw) });
   }
   const BY_ID = Object.fromEntries(ALL.map(i => [i.id, i]));
   // The script (app/letters.js): the Letters tab's own cards, scheduled like phrases but studied separately.
@@ -1315,6 +1325,10 @@
 
   // ----- Talk: Pimsleur-style lessons -----
   const DIALOGUES = window.DIALOGUES || {};
+  for (const d of Object.values(DIALOGUES)) for (const line of d.lines) if (hasForms(line.en)) {
+    const raw = line.en;
+    Object.defineProperty(line, 'en', { enumerable: true, get: () => { const f = voiceOf(line.who) === 'female'; return enFill(raw, f, !f); } });
+  }
   const NATIVE_RATE = 1.0; // the opening and closing conversations play at natural speed
   const TALK_LADDER = [8, 30, 90, 240]; // seconds: graduated interval recall within a lesson
   function nextTalk() {
@@ -3240,20 +3254,21 @@
         ask('¿Qué significa?');
         await sayRaw(s.th, folder);
         stage('speak', 'Toca para oír otra vez');
-        const others = shuffle(s.set.items.filter(i => i[2] !== s.en)).slice(0, 3).map(i => i[2]);
-        const options = shuffle([s.en, ...others]);
+        const mean = x => enFill(x, folder === 'female');
+        const others = shuffle(s.set.items.filter(i => i[2] !== s.en)).slice(0, 3).map(i => mean(i[2]));
+        const options = shuffle([mean(s.en), ...others]);
         const got = await pickChoice(options, 'list');
-        const ok = options[got] === s.en;
-        markChoices(options.indexOf(s.en), got);
+        const ok = options[got] === mean(s.en);
+        markChoices(options.indexOf(mean(s.en)), got);
         tally(sentenceKey(s.th), ok);
         return { ok, folder };
       }, async (s, res) => {
         const f = res.folder === 'female', rom = fillAs(s.rom, true, f);
         verdict(res.ok, res.ok ? 'Bien' : 'No exactamente. Escucha otra vez');
-        stage('listen', 'Escucha', s.en, rom);
+        stage('listen', 'Escucha', enFill(s.en, f), rom);
         if (!S.follow) { ui.readText.textContent = fillAs(s.th, false, f); ui.readText.hidden = false; ui.peek.textContent = rom; }
         await sayRaw(s.th, res.folder);
-        stage('speak', 'Repite', s.en, rom);
+        stage('speak', 'Repite', enFill(s.en, f), rom);
         if (!S.follow) ui.peek.textContent = rom;
       });
       await drillEnd(right, trials.length);

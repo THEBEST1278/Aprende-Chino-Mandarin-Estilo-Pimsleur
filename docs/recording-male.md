@@ -186,7 +186,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7f626d50fc` | 这是什么？ | zhè shì shén me? | ¿qué es esto? |  |
 | `cd91bb9b5a` | 那是什么？ | nà shì shén me? | ¿qué es eso? |  |
 | `deaed6c927` | 你是谁？ | nǐ shì shéi? | conversation: ¿Quién eres? |  |
-| `946d540344` | 我是新学生。这是什么？ | wǒ shì xīn xué sheng. zhè shì shén me? | conversation: Soy {un estudiante nuevo/una estudiante nueva}. ¿Qué es esto? |  |
+| `946d540344` | 我是新学生。这是什么？ | wǒ shì xīn xué sheng. zhè shì shén me? | conversation: Soy un estudiante nuevo. ¿Qué es esto? |  |
 | `69e1e0a726` | 这是中文书。 | zhè shì zhōng wén shū. | conversation: Es un libro de chino. |  |
 | `f8a9b24dcd` | 在那里。 | zài nà lǐ. | conversation: Está allá. |  |
 
@@ -232,7 +232,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ef00786a40` | 鸡肉 | jī ròu | pollo |  |
 | `92468fdf7c` | 鱼 | yú | pescado |  |
 | `183fede85f` | 我不吃肉。 | wǒ bù chī ròu. | no como carne |  |
-| `52477ff4cc` | 我吃素。 | wǒ chī sù. | soy {vegetariano/vegetariana} |  |
+| `52477ff4cc` | 我吃素。 | wǒ chī sù. | soy vegetariano |  |
 | `1161ebc545` | 很辣。 | hěn là. | pica |  |
 | `18f6f44008` | 不要辣。 | bú yào là. | sin picante, por favor |  |
 | `8a9dd78ce5` | 很好吃！ | hěn hǎo chī! | está delicioso |  |
@@ -333,7 +333,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8f0893a5d8` | 我从墨西哥来。 | wǒ cóng mò xī gē lái. | conversation: Vengo de México. |  |
 | `278f236f2d` | 来工作还是旅游？ | lái gōng zuò hái shi lǚ yóu? | conversation: ¿Por trabajo o de viaje? |  |
 | `5ac94794ea` | 我来旅游。我住十天。 | wǒ lái lǚ yóu. wǒ zhù shí tiān. | conversation: De viaje. Me quedo diez días. |  |
-| `42dab9d95b` | 好的。欢迎来中国！ | hǎo de. huān yíng lái zhōng guó! | conversation: Bien. ¡{>Bienvenido/Bienvenida} a China! |  |
+| `42dab9d95b` | 好的。欢迎来中国！ | hǎo de. huān yíng lái zhōng guó! | conversation: Bien. ¡Bienvenida a China! |  |
 
 ## Unidad 13 · En el hotel
 
@@ -368,23 +368,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `47893e8520` | 很高兴认识你。 | hěn gāo xìng rèn shi nǐ. | mucho gusto |  |
 | `97d2d33865` | 你是哪国人？ | nǐ shì nǎ guó rén? | ¿de dónde eres? (de qué país) |  |
 | `389386495f` | 哪国人 | nǎ guó rén | part of: ¿de dónde eres? (de qué país) |  |
-| `08cdff24d9` | 我是墨西哥人。 | wǒ shì mò xī gē rén. | soy {mexicano/mexicana} |  |
-| `4912771a42` | 人 | rén | example in the note for: soy {mexicano/mexicana} |  |
-| `cac20ceb06` | 墨西哥人 | mò xī gē rén | example in the note for: soy {mexicano/mexicana} |  |
-| `bf72e07ef4` | 中国人 | zhōng guó rén | example in the note for: soy {mexicano/mexicana} |  |
-| `5471e6e2bb` | 西班牙人 | xī bān yá rén | example in the note for: soy {mexicano/mexicana} |  |
-| `956438c5cc` | 我是西班牙人。 | wǒ shì xī bān yá rén. | soy {español/española} |  |
-| `52f5467514` | 我不是中国人。 | wǒ bú shì zhōng guó rén. | no soy {chino/china} |  |
+| `08cdff24d9` | 我是墨西哥人。 | wǒ shì mò xī gē rén. | soy mexicano |  |
+| `4912771a42` | 人 | rén | example in the note for: soy mexicano |  |
+| `cac20ceb06` | 墨西哥人 | mò xī gē rén | example in the note for: soy mexicano |  |
+| `bf72e07ef4` | 中国人 | zhōng guó rén | example in the note for: soy mexicano |  |
+| `5471e6e2bb` | 西班牙人 | xī bān yá rén | example in the note for: soy mexicano |  |
+| `956438c5cc` | 我是西班牙人。 | wǒ shì xī bān yá rén. | soy español |  |
+| `52f5467514` | 我不是中国人。 | wǒ bú shì zhōng guó rén. | no soy chino |  |
 | `43624514d4` | 你住在哪里？ | nǐ zhù zài nǎ lǐ? | ¿dónde vives? |  |
 | `9a273aea4d` | 我住在… | wǒ zhù zài… | vivo en… |  |
 | `cd28c06abd` | 你做什么工作？ | nǐ zuò shén me gōng zuò? | ¿a qué te dedicas? |  |
-| `dc055c3e61` | 我是老师。 | wǒ shì lǎo shī. | soy {maestro/maestra} |  |
+| `dc055c3e61` | 我是老师。 | wǒ shì lǎo shī. | soy maestro |  |
 | `dc78c0509e` | 我是学生。 | wǒ shì xué sheng. | soy estudiante |  |
 | `4c33e0ceb6` | 我在学中文。 | wǒ zài xué zhōng wén. | estoy aprendiendo chino |  |
 | `26f379c0a6` | 你好！你叫什么名字？ | nǐ hǎo! nǐ jiào shén me míng zi? | conversation: ¡Hola! ¿Cómo te llamas? |  |
-| `28d9b011f7` | 我叫大卫。你呢？ | wǒ jiào dà wèi. nǐ ne? | conversation: Me llamo {David/Ana}. ¿Y tú? |  |
+| `28d9b011f7` | 我叫大卫。你呢？ | wǒ jiào dà wèi. nǐ ne? | conversation: Me llamo David. ¿Y tú? |  |
 | `27b4012d76` | 我叫王芳。你是哪国人？ | wǒ jiào wáng fāng. nǐ shì nǎ guó rén? | conversation: Me llamo Wang Fang. ¿De dónde eres? |  |
-| `00d0cf12de` | 我是墨西哥人。我在学中文。 | wǒ shì mò xī gē rén. wǒ zài xué zhōng wén. | conversation: Soy {mexicano/mexicana}. Estoy aprendiendo chino. |  |
+| `00d0cf12de` | 我是墨西哥人。我在学中文。 | wǒ shì mò xī gē rén. wǒ zài xué zhōng wén. | conversation: Soy mexicano. Estoy aprendiendo chino. |  |
 | `a06f642c74` | 你的中文很好！ | nǐ de zhōng wén hěn hǎo! | conversation: ¡Tu chino es muy bueno! |  |
 | `a11a60bb8a` | 哪里哪里。很高兴认识你。 | nǎ lǐ nǎ lǐ. hěn gāo xìng rèn shi nǐ. | conversation: Para nada. Mucho gusto. |  |
 | `d9354d69fa` | 我也很高兴认识你。 | wǒ yě hěn gāo xìng rèn shi nǐ. | conversation: Mucho gusto también. |  |
@@ -405,7 +405,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `310c28d318` | 女儿 | nǚ ér | una hija |  |
 | `95bc94f684` | 丈夫 | zhàng fu | esposo |  |
 | `e3b2048dc5` | 妻子 | qī zi | esposa |  |
-| `488f7be10f` | 你结婚了吗？ | nǐ jié hūn le ma? | ¿estás {>casado/casada}? |  |
+| `488f7be10f` | 你结婚了吗？ | nǐ jié hūn le ma? | ¿estás casado? |  |
 | `d837490849` | 你有孩子吗？ | nǐ yǒu hái zi ma? | ¿tienes hijos? |  |
 | `203ca76724` | 你家有几口人？ | nǐ jiā yǒu jǐ kǒu rén? | ¿cuántos son en tu familia? |  |
 | `1e7b07e714` | 口 | kǒu | example in the note for: ¿cuántos son en tu familia? |  |
@@ -431,10 +431,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `99933b2ee5` | 我喜欢旅游。 | wǒ xǐ huan lǚ yóu. | me gusta viajar |  |
 | `d7af47e290` | 我们走吧！ | wǒ men zǒu ba! | ¡vámonos! |  |
 | `01afc04c9a` | 吧 | ba | example in the note for: ¡vámonos! |  |
-| `3a85181e8e` | 一起 | yì qǐ | {juntos/juntas} |  |
-| `1b01b4eeb6` | 我们一起去吧。 | wǒ men yì qǐ qù ba. | vamos {juntos/juntas} |  |
+| `3a85181e8e` | 一起 | yì qǐ | juntos |  |
+| `1b01b4eeb6` | 我们一起去吧。 | wǒ men yì qǐ qù ba. | vamos juntos |  |
 | `4f311c905b` | 你有空吗？ | nǐ yǒu kòng ma? | ¿tienes tiempo? |  |
-| `e62345ea5e` | 我很忙。 | wǒ hěn máng. | estoy {ocupado/ocupada} |  |
+| `e62345ea5e` | 我很忙。 | wǒ hěn máng. | estoy ocupado |  |
 | `e1d70e0cea` | 你这个周末有空吗？ | nǐ zhè ge zhōu mò yǒu kòng ma? | conversation: ¿Tienes tiempo este fin de semana? |  |
 | `01e569223b` | 有空。你想做什么？ | yǒu kòng. nǐ xiǎng zuò shén me? | conversation: Sí. ¿Qué quieres hacer? |  |
 | `d0ccbc8fa4` | 我们一起去看电影吧。 | wǒ men yì qǐ qù kàn diàn yǐng ba. | conversation: Vamos a ver una película. |  |
@@ -517,19 +517,19 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Chino | Pinyin | Significado | Recorded |
 |---|---|---|---|---|
-| `b13bf2968c` | 我很高兴。 | wǒ hěn gāo xìng. | estoy {contento/contenta} |  |
-| `f09997c3de` | 我很累。 | wǒ hěn lèi. | estoy {cansado/cansada} |  |
+| `b13bf2968c` | 我很高兴。 | wǒ hěn gāo xìng. | estoy contento |  |
+| `f09997c3de` | 我很累。 | wǒ hěn lèi. | estoy cansado |  |
 | `0719ea8456` | 我饿了。 | wǒ è le. | tengo hambre |  |
 | `49f13abefd` | 我渴了。 | wǒ kě le. | tengo sed |  |
 | `5334ad433b` | 我困了。 | wǒ kùn le. | tengo sueño |  |
-| `6afb3186b2` | 我很无聊。 | wǒ hěn wú liáo. | estoy {aburrido/aburrida} |  |
+| `6afb3186b2` | 我很无聊。 | wǒ hěn wú liáo. | estoy aburrido |  |
 | `76a107c0d0` | 别担心。 | bié dān xīn. | no te preocupes |  |
-| `9504e3a6e3` | 我生气了。 | wǒ shēng qì le. | estoy {enojado/enojada} |  |
+| `9504e3a6e3` | 我生气了。 | wǒ shēng qì le. | estoy enojado |  |
 | `65b3e842b5` | 你没事吧？ | nǐ méi shì ba? | ¿estás bien? |  |
 | `48c590e880` | 我没事。 | wǒ méi shì. | estoy bien, no es nada |  |
 | `83b25912f0` | 太好了！ | tài hǎo le! | ¡qué bien! |  |
 | `8650bf5d85` | 太可惜了。 | tài kě xī le. | qué lástima |  |
-| `8fe002aa1f` | 我很累，也饿了。 | wǒ hěn lèi, yě è le. | conversation: Estoy muy {cansado/cansada}, y también tengo hambre. |  |
+| `8fe002aa1f` | 我很累，也饿了。 | wǒ hěn lèi, yě è le. | conversation: Estoy muy cansado, y también tengo hambre. |  |
 | `848dc6ce20` | 我们去吃饭吧。 | wǒ men qù chī fàn ba. | conversation: Vamos a comer. |  |
 | `6d59a7f008` | 别担心，我请客。 | bié dān xīn, wǒ qǐng kè. | conversation: No te preocupes, yo invito. |  |
 
@@ -537,7 +537,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Chino | Pinyin | Significado | Recorded |
 |---|---|---|---|---|
-| `9835ec9762` | 我生病了。 | wǒ shēng bìng le. | estoy {enfermo/enferma} |  |
+| `9835ec9762` | 我生病了。 | wǒ shēng bìng le. | estoy enfermo |  |
 | `b6b28e3c3b` | 很疼。 | hěn téng. | me duele |  |
 | `4ea1680df3` | 我头疼。 | wǒ tóu téng. | me duele la cabeza |  |
 | `664bf5b8b9` | 我肚子疼。 | wǒ dù zi téng. | me duele el estómago |  |
@@ -548,7 +548,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `41deb73412` | 医院 | yī yuàn | un hospital |  |
 | `34c7afa7ee` | 药店 | yào diàn | una farmacia |  |
 | `55b7d0dbad` | 药 | yào | medicina |  |
-| `0da1b06f15` | 我过敏。 | wǒ guò mǐn. | soy {alérgico/alérgica} |  |
+| `0da1b06f15` | 我过敏。 | wǒ guò mǐn. | soy alérgico |  |
 | `cf67416602` | 救命！ | jiù mìng! | ¡auxilio! |  |
 | `52ce161f43` | 快叫救护车！ | kuài jiào jiù hù chē! | ¡llamen una ambulancia! |  |
 | `b306f74520` | 你怎么了？ | nǐ zěn me le? | conversation: ¿Qué tienes? |  |
@@ -556,7 +556,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b5d905e089` | 发烧吗？ | fā shāo ma? | conversation: ¿Tienes fiebre? |  |
 | `d995f0b8ac` | 没有发烧。 | méi yǒu fā shāo. | conversation: No tengo fiebre. |  |
 | `d15f34ee7b` | 这个药一天三次。 | zhè ge yào yì tiān sān cì. | conversation: Esta medicina, tres veces al día. |  |
-| `a34ae755f3` | 谢谢。我过敏，可以吃吗？ | xiè xie. wǒ guò mǐn, kě yǐ chī ma? | conversation: Gracias. Soy {alérgico/alérgica}, ¿la puedo tomar? |  |
+| `a34ae755f3` | 谢谢。我过敏，可以吃吗？ | xiè xie. wǒ guò mǐn, kě yǐ chī ma? | conversation: Gracias. Soy alérgico, ¿la puedo tomar? |  |
 
 ## Unidad 22 · Por teléfono
 
@@ -619,11 +619,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b4ebb992e9` | 平安 | píng ān | paz |  |
 | `33a7e930f6` | 愿上帝祝福你。 | yuàn shàng dì zhù fú nǐ. | que Dios te bendiga |  |
 | `6989932045` | 相信 | xiāng xìn | creer |  |
-| `d013fade2e` | 我是基督徒。 | wǒ shì jī dū tú. | soy {cristiano/cristiana} |  |
+| `d013fade2e` | 我是基督徒。 | wǒ shì jī dū tú. | soy cristiano |  |
 | `ffc86a3891` | 感谢上帝。 | gǎn xiè shàng dì. | gracias a Dios |  |
 | `5a8ee27daf` | 阿们 | ā men | amén |  |
-| `81f5b27e9d` | 你好！欢迎！你是基督徒吗？ | nǐ hǎo! huān yíng! nǐ shì jī dū tú ma? | conversation: ¡Hola! ¡{>Bienvenido/Bienvenida}! ¿Eres {>cristiano/cristiana}? |  |
-| `fddad3e6a2` | 是，我是基督徒。 | shì, wǒ shì jī dū tú. | conversation: Sí, soy {cristiano/cristiana}. |  |
+| `81f5b27e9d` | 你好！欢迎！你是基督徒吗？ | nǐ hǎo! huān yíng! nǐ shì jī dū tú ma? | conversation: ¡Hola! ¡Bienvenida! ¿Eres cristiana? |  |
+| `fddad3e6a2` | 是，我是基督徒。 | shì, wǒ shì jī dū tú. | conversation: Sí, soy cristiano. |  |
 | `b4fea594d0` | 感谢上帝！你有中文圣经吗？ | gǎn xiè shàng dì! nǐ yǒu zhōng wén shèng jīng ma? | conversation: ¡Gracias a Dios! ¿Tienes una Biblia en chino? |  |
 | `491d016b77` | 这本给你。 | zhè běn gěi nǐ. | conversation: Esta es para ti. |  |
 | `d9077ebf3d` | 谢谢！愿上帝祝福你。 | xiè xie! yuàn shàng dì zhù fú nǐ. | conversation: ¡Gracias! Que Dios te bendiga. |  |
@@ -670,7 +670,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a30d8f6da6` | 床 | chuáng | una cama |  |
 | `79c3e15bbc` | 要脱鞋吗？ | yào tuō xié ma? | ¿me quito los zapatos? |  |
 | `134881613f` | 谢谢你的招待。 | xiè xie nǐ de zhāo dài. | gracias por recibirme |  |
-| `f1a73d2572` | 欢迎，请进！ | huān yíng, qǐng jìn! | conversation: ¡{>Bienvenido/Bienvenida}, pasa! |  |
+| `f1a73d2572` | 欢迎，请进！ | huān yíng, qǐng jìn! | conversation: ¡Bienvenida, pasa! |  |
 | `4b6ef618ac` | 谢谢！要脱鞋吗？ | xiè xie! yào tuō xié ma? | conversation: ¡Gracias! ¿Me quito los zapatos? |  |
 | `f6272bf7b6` | 要。请坐，喝茶吧。 | yào. qǐng zuò, hē chá ba. | conversation: Sí. Siéntate, toma un té. |  |
 | `315c6d3c5b` | 谢谢。你的家很漂亮。 | xiè xie. nǐ de jiā hěn piào liang. | conversation: Gracias. Tu casa es muy bonita. |  |
@@ -735,7 +735,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bb5d0ee462` | 加班 | jiā bān | trabajar horas extra |  |
 | `64b2c1c54c` | 电子邮件 | diàn zǐ yóu jiàn | un correo electrónico |  |
 | `108f14fc33` | 我在一家公司工作。你呢？ | wǒ zài yì jiā gōng sī gōng zuò. nǐ ne? | conversation: Trabajo en una empresa. ¿Y tú? |  |
-| `d1f4ceaa4f` | 我是老师。你几点下班？ | wǒ shì lǎo shī. nǐ jǐ diǎn xià bān? | conversation: Soy {maestro/maestra}. ¿A qué hora sales del trabajo? |  |
+| `d1f4ceaa4f` | 我是老师。你几点下班？ | wǒ shì lǎo shī. nǐ jǐ diǎn xià bān? | conversation: Soy maestro. ¿A qué hora sales del trabajo? |  |
 | `779236afc2` | 六点，可是今天要加班。 | liù diǎn, kě shì jīn tiān yào jiā bān. | conversation: A las seis, pero hoy tengo que trabajar horas extra. |  |
 | `0c3b1b39a1` | 太累了！ | tài lèi le! | conversation: ¡Qué cansado! |  |
 
@@ -865,7 +865,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1c2da40d6d` | 但是 | dàn shì | pero |  |
 | `bcd5b598a3` | 因为 | yīn wèi | porque |  |
 | `2bfd44a449` | 所以 | suǒ yǐ | así que, por eso |  |
-| `9fb16ed5f1` | 因为我很累，所以我不去。 | yīn wèi wǒ hěn lèi, suǒ yǐ wǒ bú qù. | como estoy {cansado/cansada}, no voy |  |
+| `9fb16ed5f1` | 因为我很累，所以我不去。 | yīn wèi wǒ hěn lèi, suǒ yǐ wǒ bú qù. | como estoy cansado, no voy |  |
 | `24a9af6fab` | 如果 | rú guǒ | si |  |
 | `7ca171b348` | 如果下雨，我就不去。 | rú guǒ xià yǔ, wǒ jiù bú qù. | si llueve, no voy |  |
 | `31fd0bc3de` | 还是 | hái shi | o (en una pregunta) |  |
@@ -889,7 +889,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bb6b6776ce` | 然后去了上海。 | rán hòu qù le shàng hǎi. | luego fuimos a Shanghái |  |
 | `82bb4ad808` | 我们吃了很多好吃的。 | wǒ men chī le hěn duō hǎo chī de. | comimos muchas cosas ricas |  |
 | `73935d92a7` | 我交了很多朋友。 | wǒ jiāo le hěn duō péng you. | hice muchos amigos |  |
-| `6fdf67256c` | 我很开心。 | wǒ hěn kāi xīn. | estaba muy {contento/contenta} |  |
+| `6fdf67256c` | 我很开心。 | wǒ hěn kāi xīn. | estaba muy contento |  |
 | `73d14709b7` | 告诉我。 | gào su wǒ. | cuéntame |  |
 | `f5f3ef8080` | 很久以前 | hěn jiǔ yǐ qián | hace mucho tiempo |  |
 | `22fa263311` | 完了。 | wán le. | fin |  |
@@ -898,7 +898,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `99384f1bbc` | 你们去长城了吗？ | nǐ men qù cháng chéng le ma? | conversation: ¿Fueron a la Gran Muralla? |  |
 | `9b041ed3aa` | 去了！我们爬了长城。然后去了上海。 | qù le! wǒ men pá le cháng chéng. rán hòu qù le shàng hǎi. | conversation: ¡Sí! Subimos a la Gran Muralla. Luego fuimos a Shanghái. |  |
 | `aac10dc0da` | 吃了很多好吃的吧？ | chī le hěn duō hǎo chī de ba? | conversation: Comieron muchas cosas ricas, ¿verdad? |  |
-| `7148a6f89b` | 对！我也交了很多朋友。我很开心。 | duì! wǒ yě jiāo le hěn duō péng you. wǒ hěn kāi xīn. | conversation: ¡Sí! Y también hice muchos amigos. Estaba muy {contento/contenta}. |  |
+| `7148a6f89b` | 对！我也交了很多朋友。我很开心。 | duì! wǒ yě jiāo le hěn duō péng you. wǒ hěn kāi xīn. | conversation: ¡Sí! Y también hice muchos amigos. Estaba muy contento. |  |
 
 ## The alphabet
 
