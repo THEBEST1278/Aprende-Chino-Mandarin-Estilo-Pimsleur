@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aprende chino mandarín de oído</title>
   <meta name="description" content="Curso de chino mandarín gratis, de oído: escucha, recuerda en voz alta, entrena el oído para los cuatro tonos, aprende el pinyin, y repasa con repetición espaciada.">
-  <link rel="stylesheet" href="app/style.css?v=8">
+  <link rel="stylesheet" href="app/style.css?v=9">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#8a5a00">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -162,6 +162,7 @@
         <button role="tab" data-pane="sounds">Sonidos</button>
         <button role="tab" data-pane="tones">Tonos</button>
         <button role="tab" data-pane="read">Leer</button>
+        <button role="tab" data-pane="write">Escribir</button>
         <button role="tab" data-pane="progress">Progreso</button>
       </nav>
       <div class="pane" data-pane="learn" role="tabpanel">
@@ -239,6 +240,15 @@
           <p class="small">Letreros, mensajes y un cuento con palabras del curso. Lee uno y responde tres preguntas; al final lo ves con su significado y puedes oírlo entero.</p>
           <div id="textList"></div>
         </div>
+      </div>
+      <!-- Write: each letter traced, then written from memory -->
+      <div class="pane" data-pane="write" role="tabpanel" hidden>
+        <p class="eyebrow">Letras · escribir a mano</p>
+        <h1 class="next-title">Escritura</h1>
+        <button id="startWrite" class="primary start">▶&nbsp; Empezar</button>
+        <p id="writeStats" class="muted small center"></p>
+        <p class="muted small">Primero trazas un carácter y luego lo escribes de memoria, con el dedo, un lápiz o el ratón, y la app lo comprueba. Mira cada trazo y repítelo: la app comprueba el orden y la dirección. En general se va de arriba abajo y de izquierda a derecha. Son los 100 caracteres que más salen en este curso. Toca uno de abajo para practicar solo ese.</p>
+        <div id="writeList"></div>
       </div>
       <div class="pane" data-pane="progress" role="tabpanel" hidden>
         <div class="card">
@@ -522,21 +532,23 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Cerrar">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/pinyin.js?v=8"></script>
-  <script src="app/lang.js?v=8"></script>
-  <script src="app/course.js?v=8"></script>
-  <script src="app/dialogues.js?v=8"></script>
-  <script src="app/songs.js?v=8"></script>
-  <script src="app/letters.js?v=8"></script>
-  <script src="app/audio-manifest.js?v=8"></script>
-  <script src="app/audio-timing.js?v=8"></script>
-  <script src="app/audio-fixed.js?v=8"></script>
-  <script src="app/native-audio.js?v=8"></script>
-  <script src="app/etymology.js?v=8"></script>
-  <script src="app/lexicon.js?v=8"></script>
-  <script src="app/tones.js?v=8"></script>
-  <script src="app/drills.js?v=8"></script>
-  <script src="app/texts.js?v=8"></script>
-  <script src="app/app.js?v=8"></script>
+  <script src="app/pinyin.js?v=9"></script>
+  <script src="app/lang.js?v=9"></script>
+  <script src="app/course.js?v=9"></script>
+  <script src="app/dialogues.js?v=9"></script>
+  <script src="app/songs.js?v=9"></script>
+  <script src="app/letters.js?v=9"></script>
+  <script src="app/audio-manifest.js?v=9"></script>
+  <script src="app/audio-timing.js?v=9"></script>
+  <script src="app/audio-fixed.js?v=9"></script>
+  <script src="app/native-audio.js?v=9"></script>
+  <script src="app/etymology.js?v=9"></script>
+  <script src="app/lexicon.js?v=9"></script>
+  <script src="app/tones.js?v=9"></script>
+  <script src="app/drills.js?v=9"></script>
+  <script src="app/texts.js?v=9"></script>
+  <script src="app/write.js?v=9"></script>
+  <script src="app/trace.js?v=9"></script>
+  <script src="app/app.js?v=9"></script>
 </body>
 </html>
