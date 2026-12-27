@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aprende chino mandarín de oído</title>
   <meta name="description" content="Curso de chino mandarín gratis, de oído: escucha, recuerda en voz alta, entrena el oído para los cuatro tonos, aprende el pinyin, y repasa con repetición espaciada.">
-  <link rel="stylesheet" href="app/style.css?v=5">
+  <link rel="stylesheet" href="app/style.css?v=6">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#8a5a00">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -80,6 +80,7 @@
           <button id="startNew">Solo palabras nuevas</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <div id="today" class="card today">
           <div class="today-head">
             <h2 class="card-title">Hoy</h2>
@@ -177,6 +178,7 @@
           <button id="startLettersNew">Solo sonidos nuevos</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">Los caracteres chinos no dicen cómo suenan. El <b>pinyin</b> sí: es la escritura oficial del chino con letras latinas, con una marca sobre la vocal para el tono (mā má mǎ mà). Está en los diccionarios, en los letreros de las calles y en el teclado del celular. Mucho se lee como en español: a, i, u, m, n, l, f y s son las tuyas, y la h es una jota suave. Pero otras letras engañan: la b suena como nuestra p, la d como nuestra t, la q como una ch con aire, la x como un sh suave y la c como ts. Esta pestaña las enseña. Primero los cuatro tonos, luego los finales simples (a, o, e, i, u, ü), los sonidos iniciales (b p m f, j q x, zh ch sh…) y los finales más largos (ai, ang, iao…). Cada uno se ve en grande mientras lo oyes en una palabra clave, con lo que tienes que hacer con la boca. Dos tarjetas por sonido: <i>¿Cómo se dice?</i> para leer, <i>¿Cómo se escribe este sonido?</i> para escribir. Activa <b>Auto</b> para escuchar sin usar las manos. <b>Tonos</b> tiene la tabla de los tonos y las reglas de los que cambian, y <b>Leer</b> te da frases que ya sabes de oído, en caracteres, para leerlas en voz alta. También hay una <a href="printables/alphabet.html">tabla del pinyin para imprimir</a>.</p>
 
         <h2 class="card-title section-title">Todo el pinyin</h2>
@@ -269,6 +271,24 @@
         <p class="small">Frases que nunca has oído, hechas con palabras que ya sabes. Escucha y elige qué significan. No están en las lecciones, así que tienes que entenderlas, no recordarlas.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Empezar · 10 frases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Arma la frase</h2>
+        <p class="small">Ves el significado. Dilo en voz alta y luego pon las palabras en orden; sobran dos. Toca una palabra para oírla.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Empezar · 8 frases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Completa la frase</h2>
+        <p class="small">Una frase a la que le falta una palabra, y su significado. Elige la palabra que va ahí.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Empezar · 10 frases</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Escribe lo que oyes</h2>
+        <p class="small">Dictado. Suena una frase sin nada en la pantalla. Ármala palabra por palabra; toca el círculo para oírla otra vez cuantas veces quieras.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Empezar · 8 frases</button>
       </div>
     </section>
 
@@ -370,7 +390,7 @@
           <h2 class="card-title">Cómo funciona</h2>
           <p class="small"><b>Palabras</b> son tarjetas de audio con repaso espaciado. Cada frase tiene dos tarjetas: <i>¿Qué significa?</i> entrena el oído, <i>¿Cómo se dice…?</i> entrena la boca. Cada tarjeta vuelve justo antes de que la olvides. Califícala Otra vez, Bien o Fácil; <b>Auto</b> esconde los botones, marca todo bien y sigue. <b>Ya lo sé</b> salta una frase por una semana. <b>Aprender</b> junto a una unidad de la lista la empieza ahora (y el Empezar de cada día sigue con ella); <b>Repetir</b> vuelve a pasar una unidad terminada como práctica, sin cambiar cuándo vuelven sus palabras.</p>
           <p class="small"><b>Pinyin</b> enseña la escritura de los sonidos del chino con letras latinas, y los cuatro tonos. <b>Pinyin › Tonos</b> tiene la tabla de los tonos, las palabras que solo cambian en el tono, y las reglas de los tonos que cambian al juntarse. <b>Pinyin › Sonidos</b> son tarjetas rápidas de los sonidos. <b>Pinyin › Leer</b> te da frases que ya sabes de oído, en caracteres, para leerlas en voz alta.</p>
-          <p class="small"><b>Escuchar</b> es práctica que la app revisa por ti. <i>Oye el tono</i> entrena el oído para los cuatro tonos, una sílaba y luego dos a la vez. <i>Sonidos difíciles</i> pone una de dos palabras que al oído hispano le suenan casi iguales. <i>Frases nuevas</i> pone una frase que nunca has oído, hecha con palabras que sabes, y te pregunta qué significa.</p>
+          <p class="small"><b>Escuchar</b> es práctica que la app revisa por ti. <i>Oye el tono</i> entrena el oído para los cuatro tonos, una sílaba y luego dos a la vez. <i>Sonidos difíciles</i> pone una de dos palabras que al oído hispano le suenan casi iguales. <i>Frases nuevas</i> pone una frase que nunca has oído, hecha con palabras que sabes, y te pregunta qué significa. Las mismas frases vuelven en tres ejercicios más: en <i>Arma la frase</i> ves el significado y pones las palabras en orden, en <i>Completa la frase</i> eliges la palabra que falta, y <i>Escribe lo que oyes</i> es un dictado.</p>
           <p class="small"><b>Palabras › Familias</b> junta las palabras que comparten un carácter: <span lang="zh">电</span> eléctrico en <span lang="zh">电话</span> (un teléfono) y <span lang="zh">电影</span> (una película), <span lang="zh">车</span> un vehículo en <span lang="zh">火车</span> (un tren) y <span lang="zh">出租车</span> (un taxi).</p>
           <p class="small"><b>Canciones</b> enseña una canción frase por frase, de oído. Sus palabras clave también entran en Palabras.</p>
           <p class="small"><b>Conversar</b> es una lección al estilo Pimsleur para cada unidad, de 20 a 30 minutos, sin botones:</p>
@@ -395,7 +415,7 @@
           </ul>
           <h3 class="card-title" style="margin-top:12px">Las voces</h3>
           <p class="small">Las voces son las voces de computadora en mandarín de Microsoft, Yunyang (aquí Li Ming) y Xiaoxiao (Wang Fang). Son claras y dicen bien los tonos, pero no son personas. Las grabaciones de un hablante nativo las reemplazan frase por frase conforme llegan: activa <b>Poner las grabaciones de un hablante nativo</b> en Ajustes. El narrador habla con la voz en español de tu dispositivo.</p>
-          <p class="muted small">Teclas: <kbd>1</kbd> Otra vez · <kbd>2</kbd> Bien · <kbd>3</kbd> Fácil · <kbd>N</kbd> siguiente · <kbd>K</kbd> ya lo sé · <kbd>A</kbd> auto · <kbd>V</kbd> voz · <kbd>R</kbd> repetir · <kbd>Espacio</kbd> pausa · <kbd>Esc</kbd> terminar</p>
+          <p class="muted small">Teclas: <kbd>1</kbd> Otra vez · <kbd>2</kbd> Bien · <kbd>3</kbd> Fácil · <kbd>N</kbd> siguiente · <kbd>K</kbd> ya lo sé · <kbd>A</kbd> auto · <kbd>V</kbd> voz · <kbd>R</kbd> repetir · <kbd>⇧R</kbd> despacio · <kbd>Espacio</kbd> pausa · <kbd>Esc</kbd> terminar</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Buscar actualizaciones</button> <span id="updateStatus"></span></p>
       </div>
@@ -433,7 +453,9 @@
         <p class="links">
           <button id="knowLink" class="link">Ya lo sé</button>
           <button id="replay" class="link">Repetir</button>
+          <button id="replaySlow" class="link" aria-label="Repetir despacio">🐢 Lento</button>
           <button id="nextLink" class="link">Siguiente ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pausa</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -495,20 +517,20 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Cerrar">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/pinyin.js?v=5"></script>
-  <script src="app/lang.js?v=5"></script>
-  <script src="app/course.js?v=5"></script>
-  <script src="app/dialogues.js?v=5"></script>
-  <script src="app/songs.js?v=5"></script>
-  <script src="app/letters.js?v=5"></script>
-  <script src="app/audio-manifest.js?v=5"></script>
-  <script src="app/audio-timing.js?v=5"></script>
-  <script src="app/audio-fixed.js?v=5"></script>
-  <script src="app/native-audio.js?v=5"></script>
-  <script src="app/etymology.js?v=5"></script>
-  <script src="app/lexicon.js?v=5"></script>
-  <script src="app/tones.js?v=5"></script>
-  <script src="app/drills.js?v=5"></script>
-  <script src="app/app.js?v=5"></script>
+  <script src="app/pinyin.js?v=6"></script>
+  <script src="app/lang.js?v=6"></script>
+  <script src="app/course.js?v=6"></script>
+  <script src="app/dialogues.js?v=6"></script>
+  <script src="app/songs.js?v=6"></script>
+  <script src="app/letters.js?v=6"></script>
+  <script src="app/audio-manifest.js?v=6"></script>
+  <script src="app/audio-timing.js?v=6"></script>
+  <script src="app/audio-fixed.js?v=6"></script>
+  <script src="app/native-audio.js?v=6"></script>
+  <script src="app/etymology.js?v=6"></script>
+  <script src="app/lexicon.js?v=6"></script>
+  <script src="app/tones.js?v=6"></script>
+  <script src="app/drills.js?v=6"></script>
+  <script src="app/app.js?v=6"></script>
 </body>
 </html>
