@@ -539,3 +539,31 @@ return {
   "黑色": L("negro", ["negro", "negra"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "宝贝": { en: "cariño, amor", match: ["amor"] },
+  "为": { en: "por, para", match: ["por"] },
+  "康复": { en: "recuperarse", match: [] },
+  "早日": { en: "pronto", match: ["pronto"] },
+  "祝": { en: "desear", match: [] },
+  "雨下": { en: "llueve", match: [] },
+  "后": { en: "después, dentro de", match: [] },
+  "咖啡馆": { en: "un café (el lugar)", match: ["café"] },
+  "丽丽": { en: "Lili (un nombre)", match: [] },
+  "有一天": { en: "un día", match: ["un día"] },
+  "突然": { en: "de repente", match: ["de repente"] },
+  "钱包": { en: "una billetera", match: ["billetera"] },
+  "男人": { en: "un hombre", match: ["un hombre"] },
+  "是的": { en: "sí", match: ["sí"] },
+  "最后": { en: "al final", match: ["al final"] },
+  "市场": { en: "el mercado", match: ["mercado"] },
+  "面包": { en: "pan", match: ["pan"] },
+  "鸡蛋": { en: "huevos", match: ["huevos"] },
+  "西红柿": { en: "tomates", match: ["tomates"] },
+  "中": { en: "en medio de (营业中: abierto)", match: [] },
+  "营业": { en: "abierto, atender", match: ["abierto"] },
+  "休息": { en: "descansar, cerrado", match: ["cerrado"] },
+  "博物馆": { en: "un museo", match: ["museo"] },
+  "菜": { en: "comida, un plato", match: ["comida"] },
+});

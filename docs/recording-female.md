@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 773 recorded so far.
+For a woman: these are the forms a woman says. 0 of 803 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -963,3 +963,38 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3e45064825` | 春 | chūn | name of un (letter) |  |
 | `be9cb728a5` | 问 | wèn | example for un: preguntar |  |
 | `7720f8ea0a` | 黄 | huáng | name of uang (letter) |  |
+
+## Short texts
+
+| File name | Chino | Pinyin | Significado | Recorded |
+|---|---|---|---|---|
+| `e1cb603b63` | 营业中 | yíng yè zhōng | Letreros en la calle: Abierto |  |
+| `376d416983` | 今天休息 | jīn tiān xiū xi | Letreros en la calle: Cerrado hoy |  |
+| `9fbc355290` | 洗手间 | xǐ shǒu jiān | Letreros en la calle: Baño |  |
+| `680e85baf2` | 你好！我叫安娜。 | nǐ hǎo! wǒ jiào ān nà. | Anna se presenta: ¡Hola! Me llamo Anna. |  |
+| `f862479086` | 我住在北京。 | wǒ zhù zài běi jīng. | Anna se presenta: Vivo en Pekín. |  |
+| `97114aefc2` | 我三十岁，我是老师。 | wǒ sān shí suì, wǒ shì lǎo shī. | Anna se presenta: Tengo treinta años y soy maestra. |  |
+| `766c059f65` | 我结婚了，有两个孩子。 | wǒ jié hūn le, yǒu liǎng gè hái zi. | Anna se presenta: Estoy casada y tengo dos hijos. |  |
+| `c7caca3f0d` | 请去市场。 | qǐng qù shì chǎng. | La lista de compras: Por favor, ve al mercado. |  |
+| `36e9a7784e` | 我们需要面包、牛奶和鸡蛋。 | wǒ men xū yào miàn bāo, niú nǎi hé jī dàn. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `9d78cc1452` | 还要两斤西红柿。 | hái yào liǎng jīn xī hóng shì. | La lista de compras: Y un kilo de tomates. |  |
+| `7b3e459df5` | 不要买鱼，太贵了。 | bú yào mǎi yú, tài guì le. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `33c04da0a2` | 谢谢！晚上见。 | xiè xie! wǎn shang jiàn. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `56b7bda1a6` | 你好！我现在在上海。 | nǐ hǎo! wǒ xiàn zài zài shàng hǎi. | Un mensaje desde Shanghái: ¡Hola! Ahora estoy en Shanghái. |  |
+| `e289e70140` | 我第一次来这里，很漂亮。 | wǒ dì yī cì lái zhè lǐ, hěn piào liang. | Un mensaje desde Shanghái: Es mi primera vez aquí, y es muy bonito. |  |
+| `c07acaa6f0` | 昨天我去了博物馆。 | zuó tiān wǒ qù le bó wù guǎn. | Un mensaje desde Shanghái: Ayer fui al museo. |  |
+| `b42466f1b9` | 菜很好吃，也很便宜。 | cài hěn hǎo chī, yě hěn pián yi. | Un mensaje desde Shanghái: La comida es muy buena y es barata. |  |
+| `9ae7acd6ac` | 明天下雨，所以我在酒店。 | míng tiān xià yǔ, suǒ yǐ wǒ zài jiǔ diàn. | Un mensaje desde Shanghái: Mañana va a llover, así que me quedo en el hotel. |  |
+| `c7fe089e1c` | 我想你！ | wǒ xiǎng nǐ! | Un mensaje desde Shanghái: ¡Te extraño! |  |
+| `6e40beadae` | 你好，宝贝！你今天怎么样？ | nǐ hǎo, bǎo bèi! nǐ jīn tiān zěn me yàng? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `b273c29387` | 妈妈说你发烧了。 | mā ma shuō nǐ fā shāo le. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `ecf84e414b` | 多喝茶，多睡觉。 | duō hē chá, duō shuì jiào. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `c388c8b2fa` | 明天不要去上班。 | míng tiān bú yào qù shàng bān. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `d9e308fa4f` | 我为你祷告。 | wǒ wèi nǐ dǎo gào. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `e6cf626ba5` | 祝你早日康复！愿上帝祝福你！ | zhù nǐ zǎo rì kāng fù! yuàn shàng dì zhù fú nǐ! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `82d20e824b` | 有一天，丽丽去市场。 | yǒu yì tiān, lì lì qù shì chǎng. | La billetera perdida: Un día, Li Li fue al mercado. |  |
+| `a2ecac7c70` | 突然，她说："我的钱包在哪里？" | tū rán, tā shuō: wǒ de qián bāo zài nǎ lǐ? | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `7fd7050a5a` | 她很担心。 | tā hěn dān xīn. | La billetera perdida: Estaba muy preocupada. |  |
+| `dc6272af21` | 一个男人说："这是你的钱包吗？" | yí gè nán rén shuō: zhè shì nǐ de qián bāo ma? | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `0c6cba84cd` | "是的！谢谢！"丽丽说。 | shì de! xiè xie! lì lì shuō. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Li Li. |  |
+| `18eac2d8a7` | 最后她很开心。"感谢上帝！" | zuì hòu tā hěn kāi xīn. gǎn xiè shàng dì! | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

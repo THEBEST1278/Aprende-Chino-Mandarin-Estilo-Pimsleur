@@ -66,6 +66,7 @@ app/letters.js          los tonos y los sonidos, para la pestaña Pinyin
 app/pinyin.js           el pinyin de cada texto (lo hace tools/make_pinyin.py)
 app/tones.js            la página Tonos, y los pares de Sonidos difíciles
 app/drills.js           frases nuevas para Escuchar › Frases nuevas
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        los caracteres de cada palabra, y las familias
 app/songs.js            las canciones
 app/app.js              el motor (del curso de tailandés), en español

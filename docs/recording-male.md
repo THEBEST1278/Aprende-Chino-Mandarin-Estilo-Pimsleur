@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 773 recorded so far.
+For a man: these are the forms a man says. 0 of 787 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -963,3 +963,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3e45064825` | 春 | chūn | name of un (letter) |  |
 | `be9cb728a5` | 问 | wèn | example for un: preguntar |  |
 | `7720f8ea0a` | 黄 | huáng | name of uang (letter) |  |
+
+## Short texts
+
+| File name | Chino | Pinyin | Significado | Recorded |
+|---|---|---|---|---|
+| `e1cb603b63` | 营业中 | yíng yè zhōng | Letreros en la calle: Abierto |  |
+| `376d416983` | 今天休息 | jīn tiān xiū xi | Letreros en la calle: Cerrado hoy |  |
+| `9fbc355290` | 洗手间 | xǐ shǒu jiān | Letreros en la calle: Baño |  |
+| `ef3d90efbf` | 你好！对不起，我迟到了。 | nǐ hǎo! duì bu qǐ, wǒ chí dào le. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `20828a0123` | 雨下得很大。 | yǔ xià de hěn dà. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `6eb1b0803c` | 我在公交车上。 | wǒ zài gōng jiāo chē shàng. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `f519b2f036` | 我十分钟后到咖啡馆。 | wǒ shí fēn zhōng hòu dào kā fēi guǎn. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `40b2fda8fe` | 我很饿！回头见！ | wǒ hěn è! huí tóu jiàn! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `82d20e824b` | 有一天，丽丽去市场。 | yǒu yì tiān, lì lì qù shì chǎng. | La billetera perdida: Un día, Li Li fue al mercado. |  |
+| `a2ecac7c70` | 突然，她说："我的钱包在哪里？" | tū rán, tā shuō: wǒ de qián bāo zài nǎ lǐ? | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `7fd7050a5a` | 她很担心。 | tā hěn dān xīn. | La billetera perdida: Estaba muy preocupada. |  |
+| `dc6272af21` | 一个男人说："这是你的钱包吗？" | yí gè nán rén shuō: zhè shì nǐ de qián bāo ma? | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `0c6cba84cd` | "是的！谢谢！"丽丽说。 | shì de! xiè xie! lì lì shuō. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Li Li. |  |
+| `18eac2d8a7` | 最后她很开心。"感谢上帝！" | zuì hòu tā hěn kāi xīn. gǎn xiè shàng dì! | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
